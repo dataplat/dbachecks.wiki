@@ -1,6 +1,6 @@
 This wiki is currently dedicated to dbachecks development. 
 
-## Configuration Syustem
+## Configuration System
 
 This module relies on PSFramework for its infrastructure including the config system. The config system is mostly for end-user preferences, such as setting a static list of servers or skipping (internal) tests. 
 
@@ -16,11 +16,11 @@ Each configuration must be "initialized" in this file and then any changes are p
 
 Pester tags, like PowerShell command names and parameter names, are singular. Each command can have multiple tags such as `Database, Restore` and then the filename will also be attached as well.
 
-# Filenames
+## Filenames
 
 Lower case please, and in the `checks` folder
 
-# Auto completion (TEPP)
+## Auto completion (TEPP)
 
 Auto-complete is provided by PSFramework. You can edit [autocmplete.ps1](https://github.com/potatoqualitee/dbachecks/blob/master/internal/tepp/autocomplete.ps1) as required.
 
