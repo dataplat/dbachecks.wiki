@@ -4,15 +4,6 @@ This wiki is currently dedicated to dbachecks development.
 
 Below you will find a great example of our development standards
 
-* The parameter `-Tags` is pluralized
-* Actual tags are singular
-* The first Tag is unique, thereby "naming" the test `LinkedServerConnection`
-* The unique tag shows up as a unique tag in `Get-DbcCheck`
-
-![image](https://user-images.githubusercontent.com/8278033/34314532-bbfef23a-e774-11e7-95d8-67b4cb839f3a.png)
-* `$psitem` is used in lieu of `$_`
-
-
 ```
 Describe "Linked Servers" -Tags LinkedServerConnection, Connectivity, $filename {
 	(Get-SqlInstance).ForEach{
@@ -26,9 +17,23 @@ Describe "Linked Servers" -Tags LinkedServerConnection, Connectivity, $filename 
 	}
 }
 ```
+
+* The parameter `-Tags` is pluralized
+* Actual tags are singular
+* The first Tag is unique, thereby "naming" the test `LinkedServerConnection`
+* The unique tag shows up as a unique tag in `Get-DbcCheck`
+* Context mentions the instance or computer name ($psitem)
+
+![image](https://user-images.githubusercontent.com/8278033/34314532-bbfef23a-e774-11e7-95d8-67b4cb839f3a.png)
+
+* The internal command `Get-SqlInstance` or `Get-ComputerName` is used
+* The ForEach method is used (PS4+)
+* `$psitem` is used in lieu of `$_`
+
+
 ## Context usage
 
-Use context on database commands. Skip it on server commands. You can say "XYZ on $server is true"
+Every `Describe` should have at least one `Context` that mentions the `$psitem`
 
 ## Configuration System
 
@@ -48,7 +53,7 @@ Pester tags, like PowerShell command names and parameter names, are singular. Ea
 
 ## Filenames
 
-Lower case please, and in the `checks` folder
+Checks are located in the `checks` folder. Please ask if you need to add a new file, which is essentially a new Group or Category.
 
 ## Auto completion (TEPP)
 
