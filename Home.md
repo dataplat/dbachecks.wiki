@@ -1,5 +1,31 @@
 This wiki is currently dedicated to dbachecks development. 
 
+## Solid example
+
+Below you will find a great example of our development standards
+
+* The parameter `-Tags` is pluralized
+* Actual tags are singular
+* The first Tag is unique, thereby "naming" the test `LinkedServerConnection`
+* The unique tag shows up as a unique tag in `Get-DbcCheck`
+
+![image](https://user-images.githubusercontent.com/8278033/34314532-bbfef23a-e774-11e7-95d8-67b4cb839f3a.png)
+* `$psitem` is used in lieu of `$_`
+
+
+```
+Describe "Linked Servers" -Tags LinkedServerConnection, Connectivity, $filename {
+	(Get-SqlInstance).ForEach{
+		Context "Testing Linked Servers on $psitem" {
+			(Test-DbaLinkedServerConnection -SqlInstance $psitem).ForEach{
+				It "Linked Server $($psitem.LinkedServerName) has connectivity" {
+					$psitem.Connectivity | Should be $true
+				}
+			}
+		}
+	}
+}
+```
 ## Context usage
 
 Use context on database commands. Skip it on server commands. You can say "XYZ on $server is true"
