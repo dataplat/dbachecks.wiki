@@ -1,5 +1,9 @@
 This wiki is currently dedicated to dbachecks development. 
 
+## Context usage
+
+Use context on database commands. Skip it on server commands. You can say "XYZ on $server is true"
+
 ## Configuration System
 
 This module relies on PSFramework for its infrastructure including the config system. The config system is mostly for end-user preferences, such as setting a static list of servers or skipping (internal) tests. 
