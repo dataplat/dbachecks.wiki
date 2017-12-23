@@ -19,6 +19,7 @@ Describe "Linked Servers" -Tags LinkedServerConnection, Connectivity, $filename 
 ```
 
 * The parameter `-Tags` is pluralized
+* The whole line uses double quotes, which helps with our parsing for `Get-DbcCheck`
 * Actual tags are singular
 * The first Tag is unique, thereby "naming" the test `LinkedServerConnection`
 * The unique tag shows up as a unique tag in `Get-DbcCheck`
