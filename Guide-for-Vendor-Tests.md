@@ -58,6 +58,10 @@ Once you reimport the module `Import-Module dbachecks -Force`, you should see th
 **After**
 ![image](https://user-images.githubusercontent.com/8278033/34339953-92100ce4-e97b-11e7-9c3b-2e64cfc27764.png)
 
+### Note
+
+Vendor checks are for vendor-specific checks. If you have a general check that would benefit the community, please add it to the regular test files (`Database.Tests.ps1`, `Agent.Tests.ps1`, etc)
+
 If you have any questions, please ask us in #dbachecks on the [SQL Community Slack](https://dbatools.io/slack).
 
 
