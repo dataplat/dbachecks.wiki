@@ -50,13 +50,15 @@ Describe "Acme Stored Procedures" -Tags AcmeStordProceure, $filename {
 }
 ```
 
-Once you reimport the module `Inmport-Module dbachecks -Force`, you should see the tests appear in `Get-DbcCheck`. DbcCheck shows an index of all checks. 
+Once you reimport the module `Import-Module dbachecks -Force`, you should see the checks appear in `Get-DbcCheck`. DbcCheck shows an index of all checks. 
 
 **Before**
 ![image](https://user-images.githubusercontent.com/8278033/34339918-1cc601be-e97b-11e7-96c0-92c8668da1b9.png)
 
 **After**
 ![image](https://user-images.githubusercontent.com/8278033/34339953-92100ce4-e97b-11e7-9c3b-2e64cfc27764.png)
+
+If you have any questions, please ask us in #dbachecks on the [SQL Community Slack](https://dbatools.io/slack).
 
 
 
