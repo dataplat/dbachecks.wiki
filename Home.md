@@ -5,7 +5,7 @@ This wiki is currently dedicated to dbachecks development.
 Below you will find a great example of our development standards
 
 ```
-Describe "Linked Servers" -Tags LinkedServerConnection, Connectivity, $filename {
+Describe "Linked Server Connection" -Tags LinkedServerConnection, Connectivity, $filename {
 	(Get-SqlInstance).ForEach{
 		Context "Testing Linked Servers on $psitem" {
 			(Test-DbaLinkedServerConnection -SqlInstance $psitem).ForEach{
