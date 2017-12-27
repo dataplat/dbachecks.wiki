@@ -1,5 +1,13 @@
 SQL Server Vendors, we're happy to include your Tests in our module 👍 
 
+dbachecks is a framework created by and for SQL Server pros who need to validate their environments. Basically, we all share similar checklists and mostly just the server names and RPO/RTO/etc change.
+
+You can make use of our framework to enable SQL Server Professionals to quickly and easily test that your product has been set up in the manner that you expect. For example, you might wish to ensure that services have been started or set to automatic start, that correct permissions have been applied to service accounts or that supported versions are installed.
+
+### Note
+
+Vendor checks are for vendor-specific checks. If you have a general check that would benefit the community, please add it to the regular test files (`Database.Tests.ps1`, `Agent.Tests.ps1`, etc)
+
 To join in, create a file in [\checks](https://github.com/potatoqualitee/dbachecks/tree/master/checks) called `YourName.Tests.ps1`. So if your company name is Acme, then name your test file `Acme.Tests.ps1`.
 
 Follow the [dbachecks developer guide](https://github.com/potatoqualitee/dbachecks/wiki/) and add your tests. Here is a sample Vendor check
@@ -57,10 +65,6 @@ Once you reimport the module `Import-Module dbachecks -Force`, you should see th
 
 **After**
 ![image](https://user-images.githubusercontent.com/8278033/34339953-92100ce4-e97b-11e7-9c3b-2e64cfc27764.png)
-
-### Note
-
-Vendor checks are for vendor-specific checks. If you have a general check that would benefit the community, please add it to the regular test files (`Database.Tests.ps1`, `Agent.Tests.ps1`, etc)
 
 If you have any questions, please ask us in #dbachecks on the [SQL Community Slack](https://dbatools.io/slack).
 
