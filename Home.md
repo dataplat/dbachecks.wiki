@@ -59,7 +59,7 @@ Checks are located in the `checks` folder. Please ask if you need to add a new f
 
 ## Auto completion (TEPP)
 
-Auto-complete is provided by PSFramework. You can edit [autocmplete.ps1](https://github.com/potatoqualitee/dbachecks/blob/master/internal/tepp/autocomplete.ps1) as required.
+Auto-complete is provided by PSFramework. You can edit [autocomplete.ps1](https://github.com/potatoqualitee/dbachecks/blob/master/internal/tepp/autocomplete.ps1) as required.
 
 ![image](https://user-images.githubusercontent.com/8278033/34210330-c60f866c-e595-11e7-8c0a-55fb990ab850.png)
 
