@@ -34,7 +34,8 @@ Describe "Linked Server Connection" -Tags LinkedServerConnection, Connectivity, 
 
 ## Context usage
 
-Every `Describe` should have at least one `Context` that mentions the `$psitem`
+Every `Describe` should have at least one `Context` that mentions the `$psitem`.
+The `$psitem` on the `Context` block should be always at the end of the statement. At the PowerBI transformation we split and get the last position as the Instance value.
 
 ## Configuration System
 
