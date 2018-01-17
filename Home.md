@@ -55,7 +55,7 @@ Pester tags, like PowerShell command names and parameter names, are singular. Ea
 
 ## Unit Tests
 
-We have created unit tests for ensuring that these standards are followed. If you would like to see how this is done, please read the [blog post] (https://sqldbawithabeard.com/2018/01/15/using-the-ast-in-pester-for-dbachecks/)
+We have created unit tests for ensuring that these standards are followed. If you would like to see how this is done, please read the [blog post](https://sqldbawithabeard.com/2018/01/15/using-the-ast-in-pester-for-dbachecks/)
 
 ## Filenames
 
