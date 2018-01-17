@@ -53,6 +53,10 @@ Each configuration must be "initialized" in this file and then any changes are p
 
 Pester tags, like PowerShell command names and parameter names, are singular. Each command can have multiple tags such as `Database, Restore` and then the filename will also be attached as well.
 
+## Unit Tests
+
+We have created unit tests for ensuring that these standards are followed. If you would like to see how this is done, please read the [blog post] (https://sqldbawithabeard.com/2018/01/15/using-the-ast-in-pester-for-dbachecks/)
+
 ## Filenames
 
 Checks are located in the `checks` folder. Please ask if you need to add a new file, which is essentially a new Group or Category.
