@@ -1,4 +1,4 @@
-This wiki is currently dedicated to **dbachecks development.** Please read the [FAQ page](../FAQ) and the [How To Use dbachecks](../How-To-Use-dbachecks) page for usage information
+This wiki is currently dedicated to **dbachecks development.** Please read the [FAQ page](../FAQ) and the [readme](../../blob/master/readme.md) page for usage information
 
 
 ## Solid example
