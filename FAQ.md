@@ -1,5 +1,34 @@
 # FAQ
-Here's a FAQ 
+
+## Installation
+
+Q. How Do I install dbachecks?
+
+A. dbachecks is installed from the PowerShell Gallery from a machine with PowerShell version 4 or above in an **elevated prompt** using
+
+````Install-Module dbachecks````
+
+This will install it for all users of the machine. If you are unabel to run as Administrator or only want to install the module for the current user use
+
+````Install-Module dbachecks -Scope CurrentUser````
+
+***
+
+Q. I cannot access the PowerShell Gallery. How can I install dbachecks?
+
+A. You will need to use a machine that can access the internet and the PowerShell Gallery and
+
+````Save-Module -Name dbachecks, dbatools, PSFramework, Pester -Path C:\temp````
+
+Then move them to somewhere in your $env:PSModulePath, perhaps Documents\WindowsPowerShell\Modules or C:\Program Files\WindowsPowerShell\Modules and Import the module.
+
+You can also save the files in a folder and import them using
+
+````Import-Module PATHTOFOLDER\dbachecks.psd1 # -Scope CurrentUser # if not admin````
+
+but this will not make the module available to you all of the time and you will have to import it every time you wish to use it
+
+***
 
 ## Module-related questions
 
