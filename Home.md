@@ -33,11 +33,11 @@ Describe "Linked Server Connection" -Tags LinkedServerConnection, Connectivity, 
 * `$psitem` is used in lieu of `$_`
 * The assertion should validate to a value instead of True or False if possible - so
 
-````'The Results' | Should -Be 'The Results'
+`'The Results' | Should -Be 'The Results'`
 
 rather than
 
-````'The Results' -eq 'The Results' | Should -BeTrue
+`'The Results' -eq 'The Results' | Should -BeTrue`
 
 
 ## Context usage
