@@ -67,7 +67,7 @@ We have created unit tests for ensuring that these standards are followed. If yo
 
 You can run the Unit Test before submitting a PR using
 
-```` Invoke-Pester .\Tests\Unit.Tests.ps1 
+`Invoke-Pester .\Tests\Unit.Tests.ps1 `
 
 ## Filenames
 
