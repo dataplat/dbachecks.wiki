@@ -59,7 +59,7 @@ A: Just add `Remove-Module dbatools -Force` and it'll unload all related modules
 ***
 
 
-#### Q. When I try to import or update the module I get an error about The required module 'Pester' with version '4.1.1' is not loaded
+#### Q. When I try to import or update the module I get an error about The required module 'Pester' with version '4.2.0' is not loaded
 
 ![error](https://user-images.githubusercontent.com/6729780/35032185-dfe988a2-fb5d-11e7-83e3-6a41a9c89b81.png)
 
