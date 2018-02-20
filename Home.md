@@ -11,7 +11,7 @@ Describe "Linked Server Connection" -Tags LinkedServerConnection, Connectivity, 
 		Context "Testing Linked Servers on $psitem" {
 			(Test-DbaLinkedServerConnection -SqlInstance $psitem).ForEach{
 				It "Linked Server $($psitem.LinkedServerName) has connectivity" {
-					$psitem.Connectivity | Should be $true
+					$psitem.Connectivity | Should -BeTrue
 				}
 			}
 		}
@@ -31,6 +31,13 @@ Describe "Linked Server Connection" -Tags LinkedServerConnection, Connectivity, 
 * The internal command `Get-SqlInstance` or `Get-ComputerName` is used
 * The ForEach method is used (PS4+)
 * `$psitem` is used in lieu of `$_`
+* The assertion should validate to a value instead of True or False if possible - so
+
+````'The Results' | Should -Be 'The Results'
+
+rather than
+
+````'The Results' -eq 'The Results' | Should -BeTrue
 
 
 ## Context usage
@@ -57,6 +64,10 @@ Pester tags, like PowerShell command names and parameter names, are singular. Ea
 ## Unit Tests
 
 We have created unit tests for ensuring that these standards are followed. If you would like to see how this is done, please read the [blog post](https://sqldbawithabeard.com/2018/01/15/using-the-ast-in-pester-for-dbachecks/)
+
+You can run the Unit Test before submitting a PR using
+
+```` Invoke-Pester .\Tests\Unit.Tests.ps1 
 
 ## Filenames
 
