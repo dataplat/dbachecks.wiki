@@ -36,6 +36,6 @@ Invoke-Pester .\ -Show Fails
 
 Which will run much quicker as well :-)
 
-Thank you Very Mcuh for your contributions
+Thank you Very Much for your contributions
 
 dbachecks team
