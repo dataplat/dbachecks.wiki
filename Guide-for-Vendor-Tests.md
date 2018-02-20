@@ -31,10 +31,10 @@ Describe "Acme Services" -Tags AcmeService, $filename {
 		Context "Testing Acme Backup Service is running on $psitem" {
 			(Get-AcmeService -ComputerName $psitem -Type Engine).ForEach{
 				It "Acme Service should be running" {
-					$psitem.State | Should be "Running"
+					$psitem.State | Should -Be "Running"
 				}
 				It "Acme Service should have a start mode of Automatic" {
-					$psitem.StartMode | Should be "Automatic"
+					$psitem.StartMode | Should -Be "Automatic"
 				}
 			}
 		}
@@ -47,16 +47,20 @@ Describe "Acme Stored Procedures" -Tags AcmeStordProceure, $filename {
 		Context "Testing Acme admin stored procedures exist on $psitem" {
 			$results = Get-AcmeAdminSp -SqlInstance $psitem -Database dbadb
 			It "5 sprocs should be returned" {
-				($results).Count | Should be 5
+				($results).Count | Should -Be 5
 			}
 			$result = Get-AcmeAdminSp -SqlInstance $psitem -Database dbadb -Name restores
 			It "restore sproc should auto start" {
-				$results.AutoStart | Should Be $true
+				$results.AutoStart | Should -BeTrue
 			}
 		}
 	}
 }
 ```
+
+To ensure that the tests that you write will display correctly on the PowerBi report and follow our coding guidelines please run the unit test prior to submitting a PR. You ca do this from the root of the module by running
+
+`Invoke-Pester .\Tests\Unit.Tests.ps1`
 
 Once you reimport the module `Import-Module dbachecks -Force`, you should see the checks appear in `Get-DbcCheck`. DbcCheck shows an index of all checks. 
 
