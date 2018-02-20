@@ -10,7 +10,7 @@ From the root of the module folder run
 ## Load the module
 Import-Module .\dbachecks.psd1
 ## Run the Unit test
-Invoke-Pester .\
+Invoke-Pester .\Tests\Unit.Tests.ps1
 ````
 
 This will run all of the unit tests and check that you have followed the coding standards. It will look like this
