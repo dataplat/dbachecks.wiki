@@ -21,6 +21,7 @@ $dbatoolsVersion = $Modules.Where{$_.Get_Item('ModuleName') -eq 'dbatools'}[0].G
   Install-Module PSFramework  -RequiredVersion $PsFrameworkVersion  -Scope CurrentUser -Force 
 
 ````
+and then runs the Integration tests with 
 
 ````
 Invoke-Pester .\tests -ExcludeTag Integration
