@@ -2,7 +2,7 @@
 
 The build process for dbachecks is pretty much automated now.
 
-The overall process is that a merge into the Development branch sets of a build in VSTS.
+The overall process is that a merge of a PR into the Development branch sets of a build in VSTS.
 The build 
 
 installs the PowerShell modules and versions in the RequiredModules property using
