@@ -3,7 +3,22 @@
 The build process for dbachecks is pretty much automated now.
 
 The overall process is that a merge into the Development branch sets of a build in VSTS.
-The build runs
+The build 
+
+installs the PowerShell modules and versions in the RequiredModules property using
+
+````
+# Get the Module versions
+
+$PesterVersion = $Modules.Where{$_.Get_Item('ModuleName') -eq 'Pester'}[0].Get_Item('ModuleVersion')
+$PSFrameworkVersion = $Modules.Where{$_.Get_Item('ModuleName') -eq 'PSFramework'}[0].Get_Item('ModuleVersion')
+$dbatoolsVersion = $Modules.Where{$_.Get_Item('ModuleName') -eq 'dbatools'}[0].Get_Item('ModuleVersion')
+
+...............
+
+  Install-Module PSFramework  -RequiredVersion $PsFrameworkVersion  -Scope CurrentUser -Force 
+
+````
 
 ````
 Invoke-Pester .\tests -ExcludeTag Integration
