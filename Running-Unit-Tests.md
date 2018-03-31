@@ -10,7 +10,7 @@ From the root of the module folder run
 ## Load the module
 Import-Module .\dbachecks.psd1
 ## Run the Unit test
-Invoke-Pester .\Tests\Unit.Tests.ps1
+Invoke-Pester .\tests -ExcludeTag Integration
 ````
 
 This will run all of the unit tests and check that you have followed the coding standards. It will look like this
@@ -28,8 +28,8 @@ If you want to only see the failures and not all the successes you can minimise 
 ````
 ## Load the module
 Import-Module .\dbachecks.psd1
-## Run the Unit test
-Invoke-Pester .\ -Show Fails
+## Run the Unit tests
+Invoke-Pester .\tests -ExcludeTag Integration  -Show Fails
 ````
 
 ![image](https://user-images.githubusercontent.com/6729780/35035048-fe194470-fb67-11e7-8dc4-c1813ab5435a.png)
