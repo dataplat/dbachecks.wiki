@@ -10,6 +10,8 @@ installs the PowerShell modules and versions in the RequiredModules property usi
 ````
 # Get the Module versions
 
+$Modules = Get-ManifestValue -Path .\dbachecks.psd1 -PropertyName RequiredModules
+
 $PesterVersion = $Modules.Where{$_.Get_Item('ModuleName') -eq 'Pester'}[0].Get_Item('ModuleVersion')
 $PSFrameworkVersion = $Modules.Where{$_.Get_Item('ModuleName') -eq 'PSFramework'}[0].Get_Item('ModuleVersion')
 $dbatoolsVersion = $Modules.Where{$_.Get_Item('ModuleName') -eq 'dbatools'}[0].Get_Item('ModuleVersion')
