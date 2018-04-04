@@ -24,7 +24,7 @@ $dbatoolsVersion = $Modules.Where{$_.Get_Item('ModuleName') -eq 'dbatools'}[0].G
 and then runs the Integration tests with 
 
 ````
-Invoke-Pester .\tests -ExcludeTag Integration
+Invoke-Pester .\tests -ExcludeTag Integration,IntegrationTests
 ````
 
 and publishes the results at
@@ -60,7 +60,7 @@ have a look at the history, if it has failed at the Pester you can click on the 
 You can also checkout the development branch locally and run
 
 ````
-Invoke-Pester .\tests -ExcludeTag Integration -Show Fails
+Invoke-Pester .\tests -ExcludeTag Integration,IntegrationTests -Show Fails
 ````
 
 To see where the Pester Failed
