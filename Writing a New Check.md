@@ -23,7 +23,8 @@ So our logic flow would be
 - if this instance is not in the exclusion list  
      - if we want to use the recommended values  
         - check that the CurrentInstanceMaxDop property returned from Test-DbaMaxDop matches the RecommendedMaxDop property
-    - or if we want to use specific values - check that the CurrentInstanceMaxDop property returned from Test-DbaMaxDop matches the configuration item value
+    - or if we want to use specific values 
+        - check that the CurrentInstanceMaxDop property returned from Test-DbaMaxDop matches the configuration item value
 
 ## Create some configuration items
 
