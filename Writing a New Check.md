@@ -30,9 +30,9 @@ So our logic flow would be
 
 In this example we need 3 configuration items
 
-Do we want to use the recommended values - true or false
-What value do we expect - int
-Whcih instances shall we exclude - array of strings
+Do we want to use the recommended values - true or false  
+What value do we expect - int  
+Whcih instances shall we exclude - array of strings  
 
 Open the .\internal\configurations.configurations.ps1 file and add the 3 configurations using one of the other entries as an example. So I added
 
