@@ -53,9 +53,7 @@ Here is an example for the MaxDop Checks
 
 I will start with the function (I know that this is not how to do TDD but it works in this scenario)
 
-In the internal\assertions folder I created a new file called Assert-InstanceMaxDop.ps1
-
-and start it like this with parameters that match the configuration items and an Instance parameter
+In the internal\assertions folder I created a new file called Assert-InstanceMaxDop.ps1 and start it like this with parameters that match the configuration items and an Instance parameter
 
 ```` powershell
 function Assert-InstanceMaxDop {
