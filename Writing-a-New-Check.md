@@ -279,6 +279,8 @@ If you have trouble getting the mocks to work as you expect you can always use W
 
 and then when you run the unit tests you can set $VerbosePreferences = 'Continue' and you will get the verbose output and can see what is happening
 
+![image](https://user-images.githubusercontent.com/6729780/40361070-fea0e1c2-5dbf-11e8-9906-1157ea3d0e64.png)
+
 NOTE - This will not protect us from any alterations to the underlying dbatools command so for example if a parameter name or property name is changed in dbatools that would not be reflected here. We should be trying to add the relevenat unit test to the dbatools project so that it will fail if it wil break dbachecks and then we can have a discussion about the best way forward (probably altering dbachecks to use the new value) but that is beyond the scope of this post.
 
 ## Add the test to the correct file
