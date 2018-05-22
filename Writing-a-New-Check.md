@@ -130,6 +130,7 @@ Assert-InstanceMaxDop -Instance SQL0 -MaxDopValue 4
 ## Check the MaxDop Value for a correct value - Note this will not give an output
 Assert-InstanceMaxDop -Instance SQL0 -MaxDopValue 0
 ````
+![image](https://user-images.githubusercontent.com/6729780/40360769-15fedbea-5dbf-11e8-8327-a8113000cac6.png)
 
 ## Write some Unit Tests for our function
 
